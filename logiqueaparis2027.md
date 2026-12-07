@@ -11,7 +11,12 @@ There will be symposium-type seminars given by invited speakers from a range of 
 
 - <a class="linkdebugmain" href="/LAP2027/LAP2027_poster.pdf">LAP 2027 poster</a>
 - _Dates_ : 17th -- 19th February 2027
-- _Speakers_ : to be announced
+- _Speakers_ :
+    - [Sebastian Eterović][Eterovic], Vienna
+    - [Martina Iannella][Iannella], TU Wien
+    - [Marie Kerjean][Kerjean], Sorbonne Paris Nord
+    - [Adele Padgett][Padgett], Vienna
+    - [Andrea Vaccaro][Vaccaro], Lyon 1
 
 - _Location_ : Campus Grands Moulins, Université Paris Cité, 75013 Paris
 	- Amphi Turing, Sophie Germain
@@ -28,6 +33,12 @@ There will be symposium-type seminars given by invited speakers from a range of 
 
 [campus]: /IMAGES/plan_campus.png
 [HAF]: /IMAGES/plan_HAF.png
+
+[Eterovic]: https://sites.google.com/view/sebastianeterovic/home
+[Iannella]: https://martinaiannella.github.io
+[Kerjean]: https://lipn.univ-paris13.fr/~kerjean/
+[Padgett]: https://sites.google.com/view/adele-padgett
+[Vaccaro]: https://sites.google.com/view/avaccaro/home
 
 <a href="/ICONS/imj-prg_bleu.png"><img src="/ICONS/imj-prg_bleu.png" alt="IMJ-PRG" width="15%">
 <a href="/ICONS/upc.png"><img src="/ICONS/upc.png" alt="Université Paris Cité" width="15%">
