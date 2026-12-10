@@ -23,8 +23,8 @@ order: 5
 ###### second semestre
 - TD de MP2 dans L1PHYS, L1PHYSCHIM
 - TD de IN8 dans M1MATHS
-- Cours dans M2MATHS
-- Cours dans M2LMFI
+- [Valuations in algebra, model theory, and geometry](./backpages/2026-12-10-M2MFA-valuations.html), M2 MFA (M2MATHS)
+- [NIP fields](./backpages/2026-12-10-M2LMFI-NIP-fields.html) (Théorie des modèles : cours spécialisé), M2 LMFI
 
 
 [//]: # - Mercredi 16h16--18h15, 130 Olympe de Gouges
