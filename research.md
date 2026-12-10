@@ -474,22 +474,8 @@ PhD
 
 Master/M&eacute;moire
 <ul>
-    <li><a href="https://solsantoyo-math.github.io/">Sol Susana Santoyo Olivera</a>.
-        Current student, co-supervised with <a href="https://math.uniandes.edu.co/~p.cubideskovacsics/">Pablo Cubides Kovacsics</a>,
-        2026.
-    </li>
     <li>Mahsa Yadegari Khozani.
         <i>Non-definability of rings of integers</i>,
-        current student,
-        2026.
-    </li>
-    <li>Xiaorui Yin.
-        <i>Globally valued fields</i>,
-        mémoire de M2,
-        2026.
-    </li>
-    <li>Julie Plessis.
-        <i>Power series with cross-sections</i>,
         current student,
         2026.
     </li>
@@ -498,8 +484,23 @@ Master/M&eacute;moire
         current student,
         2026.
     </li>
+    <li><a href="https://solsantoyo-math.github.io/">Sol Susana Santoyo Olivera</a>.
+        <i>Axiomatizing t-henselianity and augmenting fields</i>,
+        Master's thesis (Universidad de los Andes), co-supervised with <a href="https://math.uniandes.edu.co/~p.cubideskovacsics/">Pablo Cubides Kovacsics</a>,
+        2026.
+    </li>
+    <li>Julie Plessis.
+        <i>Power series with cross-sections</i>,
+        mémoire de M2,
+        2026.
+    </li>
+    <li>Xiaorui Yin.
+        <i>Globally valued fields</i>,
+        mémoire de M2,
+        2026.
+    </li>
     <li>Thibaud Oiffer.
-        <i>Measure and dimension in pseudofinite fields</i>,
+        <i>Pseudofinite fields</i>,
         mémoire de M1,
         2026.
     </li>
