@@ -474,7 +474,7 @@ PhD
 
 Master/M&eacute;moire
 <ul>
-    <li>Mahsa Yadegari Khozani.
+    <li>Zahra Yadegari Khouzani.
         <i>Non-definability of rings of integers</i>,
         current student,
         2026.
